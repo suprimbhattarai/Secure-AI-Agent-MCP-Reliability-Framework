@@ -1,0 +1,2 @@
+# Architecture
+React calls FastAPI. FastAPI authenticates users, persists conversations, coordinates LangGraph and Claude, enforces the trusted registry and policy checks, and calls MCP servers through short-lived stdio sessions. PostgreSQL stores users, roles, tool metadata, conversations, messages, approvals, audit events, and evaluation results. The MCP servers are separate Python processes for GitHub, OpenWeather, and JSONPlaceholder. External tools are read-only. The model proposes tool calls; backend code validates and authorizes them before execution.

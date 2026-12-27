@@ -1,0 +1,2 @@
+# API
+Interactive OpenAPI documentation: `/docs`. Public: `GET /health`, `POST /api/auth/register`, `POST /api/auth/login`. Authenticated: `GET /api/auth/me`, `POST /api/chat`, `GET /api/tools`, `GET /api/approvals`, `POST /api/approvals/{id}/approve`, `POST /api/approvals/{id}/reject`, `GET /api/audit`, `GET /api/dashboard/stats`, `GET /api/evaluations`. Administrator: `POST /api/evaluations/run`. Auth uses `Authorization: Bearer <token>`.
